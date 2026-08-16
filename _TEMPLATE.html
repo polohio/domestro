@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- ====================================================================
+     PROPERTY PAGE TEMPLATE — copy this file for each new property.
+
+     HOW TO ADD A NEW PROPERTY (do this, nothing else):
+     1. Duplicate this file as /properties/your-property-slug.html
+        (slug = lowercase, hyphens instead of spaces, e.g. "hanover-parkview.html")
+     2. Find/replace every value wrapped in [[ ]] below with the real
+        property details. There are 9 of them, all near the top of <body>.
+     3. Generate a QR code pointing at
+        https://domestrohome.com/properties/your-property-slug.html
+        and save it to /assets/img/qr-your-property-slug.png
+     4. Update the <img src> for the QR code below to match that filename.
+     5. Add a line for the new property to /properties/index.html so it's
+        listed on the "Find Your Community" directory page.
+     6. Commit + push. GitHub Pages serves it automatically — no build step.
+
+     That's the whole process. The design, layout, and all styling comes
+     from /assets/css/style.css — you are NOT rebuilding a website each
+     time, just filling in ~9 facts about the new property.
+     ==================================================================== -->
+
+<title>Weekend Trash Valet at [[PROPERTY NAME]] | Domestro</title>
+<meta name="description" content="Optional Friday & Saturday trash pickup now available at [[PROPERTY NAME]]. Insured, cancel anytime. Plans from $6/pickup. Sign up in under a minute.">
+<meta property="og:title" content="Never Take Out Trash on a Weekend Again">
+<meta property="og:description" content="[[PROPERTY NAME]] residents: weekend valet trash pickup is here. $18/month or $6 per pickup — sign up in under a minute.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://domestrohome.com/properties/[[PROPERTY-SLUG]].html">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon-16.png">
+<link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+
+<nav class="site-nav">
+  <a href="/" class="brand">
+    <img src="/assets/img/crest.svg" alt="Domestro">
+    <span class="wordmark">Domestro</span>
+  </a>
+  <div class="nav-links">
+    <a href="/properties/" class="nav-label">Communities</a>
+    <a href="mailto:[[CONTACT EMAIL]]" class="nav-cta">Contact</a>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <img class="hero-watermark" src="/assets/img/crest.svg" alt="">
+  <div class="hero-inner">
+    <span class="eyebrow">New at [[PROPERTY NAME]]</span>
+    <h1>Never take out trash on a<br><em>Friday or Saturday</em> again.</h1>
+    <p class="subhead">
+      [[PROPERTY NAME]] now has an optional weekend valet pickup — filling
+      the gap left by the Sunday–Thursday service, brought to you by Domestro.
+    </p>
+  </div>
+</section>
+
+<!-- ============ FACTS ============ -->
+<section class="section-tight">
+  <div class="fact-row">
+    <div class="fact-card"><div class="label">Nights</div><div class="value">Friday &amp; Saturday</div></div>
+    <div class="fact-card"><div class="label">Pickup Window</div><div class="value">Bags out by 8:00 PM</div></div>
+    <div class="fact-card"><div class="label">Insured</div><div class="value">Fully insured service</div></div>
+    <div class="fact-card"><div class="label">Commitment</div><div class="value">Cancel anytime</div></div>
+  </div>
+</section>
+
+<!-- ============ PRICING ============ -->
+<section class="section">
+  <span class="eyebrow">Pricing</span>
+  <h2 style="margin-top:16px;">Simple, resident-friendly plans</h2>
+  <div class="pricing-row" style="margin-top:34px;">
+    <div class="pricing-card highlighted">
+      <span class="tag">Most Popular</span>
+      <div class="name">Monthly Plan</div>
+      <div class="price-row"><span class="amount">$18</span><span class="unit">/ month</span></div>
+      <div class="note">Both weekend nights covered automatically. Cancel anytime with 5 days' notice.</div>
+      <a href="[[MONTHLY STRIPE LINK]]" class="btn">Sign Up &rarr;</a>
+    </div>
+    <div class="pricing-card">
+      <div class="name">One-Time Pickup</div>
+      <div class="price-row"><span class="amount">$6</span><span class="unit">/ pickup</span></div>
+      <div class="note">No recurring obligation — pay only when you need it.</div>
+      <a href="[[ONE-TIME STRIPE LINK]]" class="btn">Sign Up &rarr;</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ QR / SIGNUP ============ -->
+<section class="section" style="padding-top:0;">
+  <div class="qr-box">
+    <div class="qr-frame">
+      <img src="/assets/img/qr-[[PROPERTY-SLUG]].png" alt="Scan to sign up">
+    </div>
+    <div>
+      <div class="headline">Scan to sign up in under a minute</div>
+      <div class="detail">
+        Or use the buttons above. Questions? Text us at
+        <b>[[PHONE NUMBER]]</b> or email <b>[[CONTACT EMAIL]]</b>.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="section" style="padding-top:0;">
+  <span class="eyebrow">Questions</span>
+  <h2 style="margin-top:16px; margin-bottom:34px;">Quick answers</h2>
+  <div class="faq">
+    <details>
+      <summary>Is this run by [[PROPERTY NAME]]'s property staff?</summary>
+      <div class="answer">No — Domestro is an independently operated service. The property is aware of and has authorized it to operate on-site, but billing, scheduling, and support all run through Domestro directly.</div>
+    </details>
+    <details>
+      <summary>What if I miss the 8:00 PM cutoff?</summary>
+      <div class="answer">Bags placed after the cutoff aren't guaranteed pickup that night, but will be included in the next scheduled pickup.</div>
+    </details>
+    <details>
+      <summary>Can I cancel anytime?</summary>
+      <div class="answer">Yes. Monthly plans can be cancelled anytime with 5 days' notice before your next billing date. One-time pickups have no ongoing commitment at all.</div>
+    </details>
+    <details>
+      <summary>What items aren't accepted?</summary>
+      <div class="answer">Hazardous materials, bulk or oversized items, and unbagged/loose trash aren't included — standard bagged household trash only.</div>
+    </details>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer-center">
+  <div class="footer-inner">
+    <div>Independently operated &middot; Not managed by [[PROPERTY NAME]] property staff &middot; <b>Domestro</b> &mdash; weekend pickup, handled.</div>
+    <div class="footer-social">
+      <a href="https://instagram.com/domestrohome">Instagram</a>
+      <a href="https://tiktok.com/@domestrohome">TikTok</a>
+      <a href="https://facebook.com/domestrohome">Facebook</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -3,12 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Domestro — Resident Services for Apartment Communities</title>
-<meta name="description" content="Domestro brings insured, locally-run resident services to apartment communities — starting with weekend trash valet, expanding to laundry, cleaning, and more.">
-<meta property="og:title" content="Domestro — Everyday Living, Tended To">
-<meta property="og:description" content="Weekend pickup, handled — with more resident services on the way. See if Domestro is available at your community.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://domestrohome.com/">
+<title>Find Your Community | Domestro</title>
+<meta name="description" content="See if Domestro's resident services are available at your apartment community.">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon-16.png">
 <link rel="stylesheet" href="/assets/css/style.css">
@@ -21,87 +17,44 @@
     <span class="wordmark">Domestro</span>
   </a>
   <div class="nav-links">
-    <a href="/properties/" class="nav-label">Communities</a>
-    <a href="/#services" class="nav-label">Services</a>
+    <a href="/" class="nav-label">Home</a>
     <a href="mailto:hello@domestrohome.com" class="nav-cta">Partner With Us</a>
   </div>
 </nav>
 
-<!-- ============ HERO ============ -->
-<section class="hero">
+<section class="hero" style="padding-bottom:50px;">
   <img class="hero-watermark" src="/assets/img/crest.svg" alt="">
   <div class="hero-inner">
-    <span class="eyebrow">Resident Services, Tended Locally</span>
-    <h1>Everyday apartment living,<br>finally <em>tended to.</em></h1>
+    <span class="eyebrow">Find Your Community</span>
+    <h1>Is Domestro at<br><em>your building?</em></h1>
     <p class="subhead">
-      Domestro brings reliable, insured, locally-run resident services to
-      apartment communities — starting with the weekend trash gap most
-      valet services leave behind, and building toward a full household
-      of care.
+      Select your community below to see current service availability
+      and sign up. Don't see your property? Reach out and we'll let you
+      know if it's coming soon.
     </p>
-    <div class="btn-row">
-      <a href="/properties/" class="btn btn-primary">Find Your Community &rarr;</a>
-      <a href="mailto:hello@domestrohome.com" class="btn btn-secondary">Partner With Us</a>
+
+    <!--
+      TO ADD A NEW PROPERTY TO THIS LIST:
+      Copy one <a class="property-item"> block below, update the href,
+      name, and area. That's the only change needed here — the actual
+      property page comes from /properties/_TEMPLATE.html (see that
+      file's top comment for the full 6-step process).
+    -->
+    <div class="property-list">
+      <a href="/properties/broadstone-toscano.html" class="property-item">
+        <div>
+          <div class="pname">Broadstone Toscano</div>
+          <div class="parea">Houston, TX</div>
+        </div>
+        <div class="arrow">&rarr;</div>
+      </a>
     </div>
   </div>
 </section>
 
-<!-- ============ VALUE PROPS ============ -->
-<section class="section" id="services">
-  <span class="eyebrow">Why Domestro</span>
-  <h2 style="margin-top:16px;">Not a marketplace. A relationship.</h2>
-  <p class="section-lead">Every community we serve gets one dedicated, vetted person — not a rotating cast of strangers from an app.</p>
-  <div class="card-row">
-    <div class="value-card">
-      <div class="index">01</div>
-      <div class="title">One Local Point of Contact</div>
-      <div class="text">The same face, the same standard, every visit — someone your community actually recognizes and trusts.</div>
-    </div>
-    <div class="value-card">
-      <div class="index">02</div>
-      <div class="title">Insured &amp; Accountable</div>
-      <div class="text">Every visit logged in real time. Fully insured operations, transparent to residents and property staff alike.</div>
-    </div>
-    <div class="value-card">
-      <div class="index">03</div>
-      <div class="title">Zero Cost to the Property</div>
-      <div class="text">Residents opt in individually — no billing, promotion, or management effort required from your team.</div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ ROADMAP ============ -->
-<section class="dark-section">
-  <span class="eyebrow">The Household, Building Out</span>
-  <h2 style="margin-top:16px;">Everyday living, tended to.</h2>
-  <p class="section-lead">We're starting with the gap left by standard weekday-only trash valet service — and building toward a full slate of on-demand household care.</p>
-  <div class="chip-row">
-    <div class="chip live"><div><div class="num">01</div><div class="chip-label">Weekend Trash Valet</div><div class="chip-status">Live Now</div></div></div>
-    <div class="chip soon"><div><div class="num">02</div><div class="chip-label">Laundry Pickup</div><div class="chip-status">Coming Soon</div></div></div>
-    <div class="chip soon"><div><div class="num">03</div><div class="chip-label">Home Cleaning</div><div class="chip-status">Coming Soon</div></div></div>
-    <div class="chip soon"><div><div class="num">04</div><div class="chip-label">Chef &amp; Food Services</div><div class="chip-status">Coming Soon</div></div></div>
-    <div class="chip soon"><div><div class="num">05</div><div class="chip-label">More, By Request</div><div class="chip-status">Coming Soon</div></div></div>
-  </div>
-</section>
-
-<!-- ============ FIND YOUR COMMUNITY ============ -->
-<section class="section" style="text-align:center;">
-  <div style="max-width:600px; margin:0 auto;">
-    <span class="eyebrow" style="justify-content:center;">Get Started</span>
-    <h2 style="margin-top:16px;">Is Domestro at your community yet?</h2>
-    <p class="section-lead" style="margin-left:auto; margin-right:auto;">
-      Check your property's page for current service availability and
-      sign-up, or reach out if you'd like to bring Domestro to your building.
-    </p>
-    <a href="/properties/" class="btn btn-brass">Find Your Community &rarr;</a>
-  </div>
-</section>
-
-<!-- ============ FOOTER ============ -->
-<footer>
+<footer class="footer-center">
   <div class="footer-inner">
     <div><b>Domestro</b> — everyday living, tended to.</div>
-    <div>hello@domestrohome.com &middot; [Phone Number]</div>
     <div class="footer-social">
       <a href="https://instagram.com/domestrohome">Instagram</a>
       <a href="https://tiktok.com/@domestrohome">TikTok</a>
